@@ -21,7 +21,16 @@ The .svelte file has a clear structure that should be used everytime when using 
 By enhanced i mean:
 - Easy to update state with a function and a variable bound to an event.
 ```svelte
+<script lang="js">
+let counter = 0;
 
+function add() {
+  counter++
+}
+</script>
+
+<p>Clicked {counter} times</p>
+<button on:click={add}></button>
 ```
 - Conditional logic or loops
 ```svelte
@@ -34,7 +43,7 @@ By enhanced i mean:
 Svelte has a really easy to use file structure that makes routing easy peasy, it's as easy as creating a map called 'routes' and adding files to that that end with .svelte and BAM! that's your route created.
 
 ## Sending data between different components
-Parent to child data is passed by using export for more advanced passing data a setContext is used for sending data same as observable stores created by Svelte. In the template you can subscribe to a store and then your data will be served to you.
+Parent to child data is passed by using export for more advanced passing data a [setContext](https://svelte.dev/tutorial/context-api) is used for sending data same as [observable stores](https://svelte.dev/tutorial/writable-stores) created by Svelte. In the template you can subscribe to a store and then your data will be served to you.
 
 ## Compiling
 After all that you can use the Svelte compiler to compile it all to basic JS and if you did build a big app then [Svelte Kit](https://kit.svelte.dev/) is advised to use because of server side rendering, routing and code splitting.
