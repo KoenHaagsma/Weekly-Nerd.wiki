@@ -1,4 +1,5 @@
 # 4 times CSS Scrolling
+![Four times CSS Scrolling](./images/4_Times_CSS_Scrolling.png)
 
 
 ## Scroll behavior
