@@ -20,7 +20,7 @@ if the content extends outside of its box then that content will be hidden whils
 - Initial;
 Uses the default value which is visible.
 - Inherit.
-Sets the overflow to the value of the parent that it's in.
+Sets the overflow to the value of the parent that it's in.<br><br>
 The overflow property can also be used seperatly from the x or y axis of a website. It is then written as:
 - overflow-x;
 - overflow-y;
