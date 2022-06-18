@@ -24,6 +24,6 @@ Below here are all Weekly nerds and the three articles i wrote myself, i added 2
 - [CSS Scrolling](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/CSS-Scrolling)
 - [Front-end vs Back-end](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/Front-end-vs-Back-end)
 - [TypeScript]()
-- [Svelte]()
+- [Svelte](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/Svelte)
 
 
