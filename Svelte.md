@@ -1,4 +1,5 @@
 # Svelte
+![Svelte](./images/Svelte.png)
 
 Svelte _'CYBERNETICALLY ENHANCED WEB APPS'_ or in the other way: _Attractively thin, graceful, and stylish_ a Javascript tool to build basic UI components like the competing frameworks React, Angular and Vue. Svelte is not like the frameworks named a Javascript runtimer but a compiler, this means that it ships a small package of code to the browser which means that it's high performance. Besides that it's actually really easy to use compared to all the for example React Hooks that you need to learn. 
 
