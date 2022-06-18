@@ -6,7 +6,6 @@ By Types we mean:
 - Boolean
 - Number
 - String
-- Etc.
 
 It's easy to declare the type of the variables and Object by defining types by doing this:
 Variable:
