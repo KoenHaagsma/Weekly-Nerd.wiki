@@ -1,0 +1,5 @@
+Alvaro Montoro was een online weekly nerd, hij is echt goed in CSS, dat viel me vooral op doordat hij zei dat hij relaxed als hij CSS schrijft, kan me dat op dit moment nog niet echt voorstellen.
+
+Hij vertelde over dat hij allemaal characters maakt met CSS hij trekt ze letterlijk over maar dan met CSS, daarnaast maakt hij ook hele spelletjes in alleen CSS! Fascinerend! Ik ben wel van mening dat het met JS een stuk korter en anders kan maar de gedachte al dat je dat alleen met CSS kan doen laat zien hoe krachtig CSS eigenlijk is.
+
+Hij liet ook zijn code zien van de verschillende projecten, het ‘viel’ eigenlijk wel mee hoeveel CSS er is geschreven, nu gebruikt bij wel SCSS waar je verschillende dingen in kan doen die je in CSS niet kan doen. Als hij dan zijn SCSS omzette naar CSS dan waren het voor het grootste spelletje ongeveer 6000 lines aan CSS, ‘valt’ eigenlijk super mee.
