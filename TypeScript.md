@@ -8,10 +8,10 @@ By Types we mean:
 - String
 
 It's easy to declare the type of the variables and Object by defining types by doing this:
-Variable:
+- Variable:
 Javascript has TypeScript under the hood because that makes Javascript easier to use, it knows what type a variable is by looking at the value.
 
-Defining the objects shape:
+- Defining the objects shape:
 ```typescript
 interface User {
   name: string;
