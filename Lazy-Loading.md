@@ -1,4 +1,5 @@
 # Lazy Loading
+![Lazy Loading](./images/Lazy_Loading.png)
 
 ## Sources
 - https://web.dev/fast/#lazy-load-images-and-video
