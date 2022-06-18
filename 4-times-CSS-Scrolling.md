@@ -1,10 +1,10 @@
 # 4 times CSS Scrolling
 
 
-## Scroll-behavior
+## Scroll behavior
 ## Overflow
 ## Scroll snap
-## @Scroll-timeline
+## Scroll timeline
 
 ## Sources
 - https://css-tricks.com/almanac/properties/s/scroll-behavior/
