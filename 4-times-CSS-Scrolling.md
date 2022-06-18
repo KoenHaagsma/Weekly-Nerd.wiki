@@ -27,7 +27,24 @@ The overflow property can also be used seperatly from the x or y axis of a websi
 - overflow-y;
 
 ## Scroll snap
+Scroll snap allows you to lock the viewport to certain elements or locations after a user has finished scrolling.
+It's great for when using scrolling on the x or y axis, when you want a element fully visible even when the user only scrolled a bit to the certain element. Scroll snap is widely support by all browsers and therefore really nice to use and create a good user experience.
+
+Scroll snap is set when setting scroll-snap-type on the parent and scroll-snap-align is set on the child elements.
+There are different kind of values a scroll-snap-type can contain:
+- x proximity
+- x mandatory
+- y proximity
+- y mandatory
+- both mandatory
+
+And scroll-snap-align can be set to:
+- start
+- center
+- end
+
 ## Scroll timeline
+Scroll timeline is not supported by all browsers but will be in the future, scroll timeline defines an AnimationTimeline whose time values are determined by scrolling progress on the website, on both the x and y axis, it can then be set to an animation, this means that we can set animation based on the depth that a user has scrolled to. This allows for really nice animation and interactivity with the website, it will open a lot of new doors.
 
 ## Sources
 - https://css-tricks.com/almanac/properties/s/scroll-behavior/
