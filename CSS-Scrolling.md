@@ -1,3 +1,0 @@
-# CSS Scrolling
-
-## Sources
