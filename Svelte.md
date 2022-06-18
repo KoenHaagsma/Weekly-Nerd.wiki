@@ -42,7 +42,7 @@ function add() {
 ## Routing
 Svelte has a really easy to use file structure that makes routing easy peasy, it's as easy as creating a map called 'routes' and adding files to that that end with .svelte and BAM! that's your route created.
 
-It is as easy as creating an ```svelte <a></a>``` tag with the href attribute to go to a route.
+It is as easy as creating an ```<a></a>``` tag with the href attribute to go to a route.
 
 ## Sending data between different components
 Parent to child data is passed by using export for more advanced passing data a [setContext](https://svelte.dev/tutorial/context-api) is used for sending data same as [observable stores](https://svelte.dev/tutorial/writable-stores) created by Svelte. In the template you can subscribe to a store and then your data will be served to you.
