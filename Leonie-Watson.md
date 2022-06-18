@@ -1,1 +1,6 @@
 ## Leonie Watson
+
+Leonie Watson haar weekly nerd was pittig groot georganiseerd, we zaten niet op ons plekje maar op een grote plek omdat er veel vraag naar haar talk was.
+Leonie is blind en heeft daarom andere manier om interactie te hebben met het internet. Ze vertelde over screen readers en hoe die zijn ontwikkeld over de tijd. Ze liet dan ook screen readers horen van oud naar nieuw, de echt eerste screen readers waren echt saai! Amper hoogte verschil en speling in de tekst en daarom erg plat, er is niet veel aan. Steeds verder in haar demo ging ze naar de nieuwere screen readers en echt wow wat een verschil. Er zit nu al steeds meer hoogte en speling in het spreken van de screen reader en daardoor wordt het allemaal een stuk interessanter voor mensen zoals Leonie die een andere manier hebben om interactie te hebben met een computer.
+
+Wat Leonie vertelde was erg inspirerend vooral omdat vooraf je helemaal niet na denkt over dat dat soort mensen ook een computer gebruiken, we denken vaak vanuit de ideale situatie en daarom een inzicht om rekening mee te houden.
