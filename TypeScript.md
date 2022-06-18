@@ -4,7 +4,7 @@ TypeScript is Javascript but with syntax for types, for catching error early in 
 It adds syntax on top of Javascript allowing developer to add Types.
 By Types we mean:
 - Boolean
-- Integer
+- Number
 - String
 - Etc.
 
