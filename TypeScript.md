@@ -1,4 +1,6 @@
 # TypeScript
+![TypeScript](./images/TypeScript.png)
+
 TypeScript is Javascript but with syntax for types, for catching error early in the editor, and also great for working in teams because of the error catching. TypeScript is developed and maintained by Microsoft, it's a strict syntactical superset of Javascript.
 
 It adds syntax on top of Javascript allowing developer to add Types.
