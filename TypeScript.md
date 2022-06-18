@@ -44,7 +44,8 @@ function getLength(obj: string | string[]) {
 }
 ```
 
-Here the cuntion accepts a String or an Array of Strings, but nothing else!
+Here the function accepts a String or an Array of Strings, but nothing else!
+So TypeScript is in some ways also flexible, but not the full way that JavaScript is.
 
 ## Sources
 - https://www.typescriptlang.org/
