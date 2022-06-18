@@ -81,8 +81,8 @@ The front-ender works on the UI and layout of the website and thinks about usabi
 ### Salary
 I'm comparing the median salary of both developer in the Netherlands to eachother, consider this: everybody earns different based on the skills and years they are working, that's why I take the median salary, also the salary is based on a 40h per week contract.
 
-Front-end dev: €3570
-Back-end dev: €3870
+- Front-end dev: €3570
+- Back-end dev: €3870
 
 This difference mostly traces back to the difficulty of the languages the developer uses, the back-end developer has harder languages to learn so that explains the salary difference
 
