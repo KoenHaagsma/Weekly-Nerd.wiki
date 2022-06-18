@@ -23,7 +23,7 @@ Below here are all Weekly nerds and the three articles i wrote myself, i added 2
 - [Lazy Loading](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/Lazy-Loading)
 - [CSS Scrolling](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/CSS-Scrolling)
 - [Front-end vs Back-end](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/Front-end-vs-Back-end)
-- [TypeScript]()
+- [TypeScript](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/TypeScript)
 - [Svelte](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/Svelte)
 
 
