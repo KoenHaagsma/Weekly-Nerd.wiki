@@ -19,9 +19,15 @@ Below here are all Weekly nerds and the three articles i wrote myself, i added 2
 - [Leonie Watson](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/Leonie-Watson)
 - _~~Rian Rietveld~~ missed_
 
+## Weekly mingle:
+- [DEPT](https://github.com/KoenHaagsma/Weekly-Nerd/wiki/DEPT)
+- _~~De Voorhoede~~ missed_
+- [Build in Amsterdam](https://github.com/KoenHaagsma/Weekly-Nerd/wiki/Build-in-Amsterdam)
+- [Label A](https://github.com/KoenHaagsma/Weekly-Nerd/wiki/Label-A)
+
 ## Articles
 - [Lazy Loading](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/Lazy-Loading)
-- [4 Times CSS scrolling](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/4-times-css-scrolling)
+- [CSS Scrolling](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/CSS-Scrolling)
 - [Front-end vs Back-end](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/Front-end-vs-Back-end)
 - [TypeScript](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/TypeScript)
 - [Svelte](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/Svelte)
