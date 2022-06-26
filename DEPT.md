@@ -1,6 +1,4 @@
-## DEPT
-
-_DEPT digital agency_
+## DEPT digital agency
 
 - Menno de Vries en Gijs Laarman
 - Groot bedrijf
