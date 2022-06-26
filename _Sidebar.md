@@ -11,9 +11,15 @@
 - [Leonie Watson](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/Leonie-Watson)
 - _~~Rian Rietveld~~ missed_
 
+## Weekly mingle:
+- [DEPT](https://github.com/KoenHaagsma/Weekly-Nerd/wiki/DEPT)
+- _~~De Voorhoede~~ afwezig_
+- [Build in Amsterdam](https://github.com/KoenHaagsma/Weekly-Nerd/wiki/Build-in-Amsterdam)
+- [Label A](https://github.com/KoenHaagsma/Weekly-Nerd/wiki/Label-A)
+
 ## Articles
 - [Lazy Loading](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/Lazy-Loading)
-- [4 times CSS Scrolling](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/4-times-CSS-Scrolling)
+- [CSS Scrolling](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/CSS-Scrolling)
 - [Front-end vs Back-end](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/Front-end-vs-Back-end)
 - [TypeScript](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/TypeScript)
 - [Svelte](https://github.com/KoenHaagsma/weekly-nerd-2122/wiki/Svelte)
